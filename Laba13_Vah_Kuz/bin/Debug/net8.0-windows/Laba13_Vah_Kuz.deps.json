@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Laba13_Vah_Kuz/1.0.0": {
+        "runtime": {
+          "Laba13_Vah_Kuz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Laba13_Vah_Kuz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
